@@ -1,3 +1,4 @@
+[![CI](https://github.com/jaymex1115/TMA3084_G02_104499_Hotel_Reservation_App/actions/workflows/ci.yml/badge.svg)](https://github.com/jaymex1115/TMA3084_G02_104499_Hotel_Reservation_App/actions/workflows/ci.yml)
 # hotel_reservation_app
 
 A new Flutter project.
